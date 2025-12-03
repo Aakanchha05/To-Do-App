@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9ad1, #a6d0ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 480px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.title {
+    font-size: 35px;
+    font-weight: 600;
+    color: white;
+}
+
+.subtitle {
+    color: white;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.inputBox {
+    display: grid;
+    grid-template-columns: 1fr 110px 90px 80px;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    background: rgba(255,255,255,0.8);
+    outline: none;
+}
+
+#addBtn {
+    background: #ff4da6;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background: #e04195;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.filterBtn {
+    padding: 8px 15px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.filterBtn.active {
+    background: #ff4da6;
+    color: white;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+    background: rgba(255,255,255,0.85);
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+}
+
+.task-info span {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.date-time {
+    font-size: 12px;
+    color: #555;
+}
+
+.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.deleteBtn {
+    background: #ff5b5b;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.deleteBtn:hover {
+    background: #e04848;
+}
+
